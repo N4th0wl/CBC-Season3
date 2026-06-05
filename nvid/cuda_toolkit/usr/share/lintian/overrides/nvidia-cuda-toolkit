@@ -1,0 +1,17 @@
+# The NVIDIA license does not allow any form of modification.
+hardening-no-bindnow
+hardening-no-fortify-functions
+hardening-no-pie
+binary-has-unneeded-section
+exit-in-shared-library
+spelling-error-in-binary
+
+# Documentation and manpages are no longer bundled since 11.1.
+no-manual-page
+
+# Some of NVIDIA's binaries expect files at certain relative paths.
+executable-in-usr-lib
+
+# Monolithic installation tree shim for clang++ --cuda-path=/usr/lib/cuda
+package-contains-empty-directory [usr/lib/cuda/bin/]
+package-contains-empty-directory [usr/lib/cuda/lib64/]

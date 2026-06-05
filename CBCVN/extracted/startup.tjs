@@ -1,0 +1,12 @@
+property _dummyProp { getter {} setter (v) {} }
+with(Window) {
+    &.innerSunken    = &_dummyProp;
+    &.showScrollBars = &_dummyProp;
+}
+Plugins.link("menu.dll");
+Plugins.link("KAGParser.dll");
+
+Scripts.execStorage("cipher.tjs");
+Scripts.execStorage("validator.tjs");
+Scripts.execStorage("flag_data.tjs");
+Scripts.execStorage("system/Initialize.tjs");
